@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Leadership | Tenth Consult</title>
+  <meta name="description" content="Meet the leadership team at Tenth Consult — the experienced professionals behind our transformative sales consulting solutions across Africa and beyond.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* ── TEAM PAGE EXTRAS ──────────────────── */
+    .leadership-section {
+      padding: 7rem 0;
+      background: var(--bg-soft);
+    }
+    /* leadership cards */
+    .leadership-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3rem;
+      margin-top: 5rem;
+      max-width: 960px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .leader-card {
+      position: relative;
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: 28px;
+      overflow: hidden;
+      transition: all .5s var(--ease-out);
+      box-shadow: 0 4px 20px rgba(11,27,41,.06);
+      cursor: pointer;
+    }
+    .leader-card::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(
+        to bottom,
+        transparent 40%,
+        rgba(11,27,41,.95) 100%
+      );
+      z-index: 2;
+    }
+    .leader-card:hover {
+      transform: translateY(-12px);
+      border-color: rgba(246,123,34,.3);
+      box-shadow: 0 30px 80px rgba(0,0,0,.5), 0 0 0 1px rgba(246,123,34,.15);
+    }
+    .leader-photo {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      transition: transform .6s var(--ease-out);
+    }
+    .leader-card:hover .leader-photo {
+      transform: scale(1.06);
+    }
+    .leader-info {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 2.5rem 2rem 2rem;
+      z-index: 3;
+      transform: translateY(8px);
+      transition: transform .4s var(--ease-out);
+    }
+    .leader-card:hover .leader-info { transform: translateY(0); }
+
+    .leader-role {
+      display: inline-flex; align-items: center; gap: .4rem;
+      background: var(--orange);
+      color: var(--white);
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: .3rem .8rem;
+      border-radius: 50px;
+      margin-bottom: .75rem;
+    }
+    .leader-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.7rem;
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.15;
+      letter-spacing: -.02em;
+    }
+    .leader-title {
+      font-size: .85rem;
+      color: rgba(255,255,255,.6);
+      font-weight: 500;
+      margin-top: .3rem;
+    }
+    .leader-divider {
+      width: 40px; height: 2px;
+      background: var(--orange);
+      border-radius: 2px;
+      margin: 1rem 0;
+      transition: width .4s var(--ease-out);
+    }
+    .leader-card:hover .leader-divider { width: 70px; }
+    .leader-bio {
+      font-size: .875rem;
+      color: rgba(255,255,255,.6);
+      line-height: 1.7;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .5s var(--ease-out), opacity .4s ease;
+      opacity: 0;
+    }
+    .leader-card:hover .leader-bio { max-height: 120px; opacity: 1; }
+
+    .leader-socials {
+      display: flex; gap: .5rem;
+      margin-top: 1rem;
+      opacity: 0; transform: translateY(10px);
+      transition: all .4s var(--ease-out) .1s;
+    }
+    .leader-card:hover .leader-socials { opacity: 1; transform: translateY(0); }
+    .leader-social-btn {
+      width: 34px; height: 34px;
+      border-radius: 8px;
+      background: rgba(255,255,255,.1);
+      border: 1px solid rgba(255,255,255,.15);
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(255,255,255,.7); font-size: .8rem;
+      transition: all .3s;
+    }
+    .leader-social-btn:hover { background: var(--orange); border-color: var(--orange); color: #fff; }
+
+    /* orange corner accent */
+    .leader-card .corner-accent {
+      position: absolute;
+      top: 1.5rem; right: 1.5rem;
+      z-index: 4;
+      width: 50px; height: 50px;
+      border-radius: 14px;
+      background: rgba(246,123,34,.15);
+      border: 1px solid rgba(246,123,34,.25);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem; color: var(--orange);
+      backdrop-filter: blur(8px);
+      opacity: 0; transform: scale(.8);
+      transition: all .4s var(--ease-spring);
+    }
+    .leader-card:hover .corner-accent { opacity: 1; transform: scale(1); }
+
+    /* tagline section */
+    .team-tagline {
+      text-align: center;
+      padding: 2rem 0 5rem;
+      font-family: 'Outfit', sans-serif;
+      font-size: 1rem;
+      color: var(--text-muted);
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+    .team-tagline span { color: var(--orange); }
+
+    /* ── VALUES BANNER ───────────────────── */
+    .values-banner {
+      background: var(--bg-white);
+      padding: 7rem 0;
+    }
+    .values-banner-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      text-align: center;
+    }
+    .vb-item { padding: 2rem; }
+    .vb-icon {
+      width: 56px; height: 56px;
+      background: var(--orange-dim);
+      border: 1px solid rgba(246,123,34,.2);
+      border-radius: 16px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem; color: var(--orange);
+      margin: 0 auto 1rem;
+      transition: all .4s var(--ease-spring);
+    }
+    .vb-item:hover .vb-icon { background: var(--orange); color: #fff; transform: rotate(6deg) scale(1.1); }
+    .vb-title { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 1.05rem; color: var(--navy); margin-bottom: .5rem; }
+    .vb-desc { font-size: .85rem; color: var(--text-mid); line-height: 1.6; }
+
+    /* ── RESPONSIVE ────────────────────── */
+    @media (max-width: 768px) {
+      .leadership-grid { grid-template-columns: 1fr; max-width: 460px; }
+      .values-banner-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-ring"></div>
+    <p class="loader-text">TENTH CONSULT</p>
+  </div>
+
+  <div class="cursor-glow"></div>
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- ── HEADER ───────────────────────────── -->
+  <header id="main-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="IMG-20260710-WA0013.jpg" alt="Tenth Consult"  onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="logo-text" style="display:none">Tenth<span>Consult</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="team.html" class="active">Team</a>
+        <a href="contact.html" class="nav-cta"><i class="fas fa-paper-plane"></i> Contact Us</a>
+      </nav>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav id="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="team.html">Team</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section class="page-hero">
+    <div class="orb orb-1" style="width:400px;height:400px;top:-80px;right:-50px"></div>
+    <div class="orb orb-2" style="width:300px;height:300px;bottom:-60px;left:-60px"></div>
+    <div class="container">
+      <div class="page-hero-content">
+        <div class="section-tag">The People Behind the Results</div>
+        <h1>Meet Our <span style="color:var(--orange)">Leadership</span></h1>
+        <p style="color:rgba(255,255,255,.6);font-size:1.05rem;max-width:580px;margin-top:.75rem;line-height:1.7">Experienced professionals united by a shared passion for sales excellence, leadership development, and transformative growth.</p>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep"><i class="fas fa-chevron-right" style="font-size:.65rem"></i></span>
+          <span class="current">Our Team</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── LEADERSHIP CARDS ────────────── -->
+  <section class="leadership-section section">
+    <div class="container">
+      <div class="leadership-grid" style="margin-top:0">
+
+        <!-- MANAGING PARTNER — Mrs. Esuman -->
+        <div class="leader-card reveal from-left" data-delay="100">
+          <div class="corner-accent"><i class="fas fa-crown"></i></div>
+          <img class="leader-photo" src="IMG-20260710-WA0016.jpg" alt="Mrs. Esuman — Managing Partner, Tenth Consult" onerror="this.src='https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=700&q=80'">
+          <div class="leader-info">
+            <span class="leader-role"><i class="fas fa-star" style="font-size:.6rem"></i> Managing Partner</span>
+            <h2 class="leader-name">Mrs. Esuman</h2>
+            <p class="leader-title">Managing Partner &amp; Co-Founder, Tenth Consult</p>
+            <div class="leader-divider"></div>
+            <p class="leader-bio">A visionary leader with deep expertise in business strategy and operations, Mrs. Esuman co-founded Tenth Consult to bridge the gap between sales ambition and commercial reality for businesses across Africa.</p>
+            <div class="leader-socials">
+              <a href="#" class="leader-social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="leader-social-btn" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- LEAD FACILITATOR — Maxwell Esuman -->
+        <div class="leader-card reveal from-right" data-delay="200">
+          <div class="corner-accent"><i class="fas fa-bolt"></i></div>
+          <img class="leader-photo" src="maxwel.png" alt="Maxwell Esuman — Lead Facilitator &amp; Training Consultant, Tenth Consult" onerror="this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80'" style="object-position:center top">
+          <div class="leader-info">
+            <span class="leader-role"><i class="fas fa-certificate" style="font-size:.6rem"></i> Lead Facilitator</span>
+            <h2 class="leader-name">Maxwell Esuman</h2>
+            <p class="leader-title">Lead Facilitator &amp; Training Consultant</p>
+            <div class="leader-divider"></div>
+            <p class="leader-bio">Maxwell is a certified sales trainer and coach with extensive experience designing and delivering high-impact sales programs. His hands-on, results-focused facilitation style has transformed sales teams across multiple industries.</p>
+            <div class="leader-socials">
+              <a href="#" class="leader-social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="leader-social-btn" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /leadership-grid -->
+
+      <!-- People. Performance. Progress. -->
+      <p class="team-tagline reveal from-bottom" data-delay="300">
+        <span>People.</span> Performance. <span>Progress.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ── MARQUEE ──────────────────────────── -->
+  <div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item"><span class="dot"></span> People</div>
+      <div class="marquee-item"><span class="dot"></span> Performance</div>
+      <div class="marquee-item"><span class="dot"></span> Progress</div>
+      <div class="marquee-item"><span class="dot"></span> Sales Excellence</div>
+      <div class="marquee-item"><span class="dot"></span> Leadership Development</div>
+      <div class="marquee-item"><span class="dot"></span> Sustainable Growth</div>
+      <div class="marquee-item"><span class="dot"></span> Transformative Results</div>
+      <div class="marquee-item"><span class="dot"></span> Global Methodology</div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       VALUES BANNER
+  ═══════════════════════════════════════ -->
+  <section class="values-banner section">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:3rem" class="reveal from-bottom">
+        <div class="section-tag" style="justify-content:center">Our Commitment</div>
+        <h2 class="section-title">How We <span class="accent">Show Up</span> For You</h2>
+      </div>
+      <div class="values-banner-grid">
+        <div class="vb-item reveal from-bottom" data-delay="0">
+          <div class="vb-icon"><i class="fas fa-handshake"></i></div>
+          <h3 class="vb-title">Partnership First</h3>
+          <p class="vb-desc">We work as an extension of your team, not just external consultants. Your success is our mission.</p>
+        </div>
+        <div class="vb-item reveal from-bottom" data-delay="120">
+          <div class="vb-icon"><i class="fas fa-certificate"></i></div>
+          <h3 class="vb-title">Certified Excellence</h3>
+          <p class="vb-desc">Every engagement draws on internationally certified frameworks and evidence-based sales methodologies.</p>
+        </div>
+        <div class="vb-item reveal from-bottom" data-delay="240">
+          <div class="vb-icon"><i class="fas fa-chart-line"></i></div>
+          <h3 class="vb-title">Measurable Impact</h3>
+          <p class="vb-desc">We define success by numbers — revenue growth, conversion rates, pipeline health, and team performance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CTA
+  ═══════════════════════════════════════ -->
+  <section class="cta-section section">
+    <div class="cta-grid-lines"></div>
+    <div class="container">
+      <div class="cta-content reveal scale-in">
+        <div class="section-tag" style="justify-content:center">Work With Our Team</div>
+        <h2 class="cta-title">Ready to Experience the<br><span style="color:var(--orange)">Tenth Consult Difference?</span></h2>
+        <p class="cta-subtitle">Our leadership team brings decades of combined expertise to every engagement. Let's have a conversation about your growth goals.</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+          <a href="contact.html" class="btn-primary" id="team-cta-btn" style="font-size:1rem;padding:1.1rem 2.5rem">
+            Get in Touch <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="services.html" class="btn-outline" id="team-services-btn" style="font-size:1rem;padding:1.1rem 2.5rem">
+            View Our Services
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ──────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="IMG-20260710-WA0013.jpg" alt="Tenth Consult"  onerror="this.style.display='none'">
+          <p>Empowering Growth, Inspiring Leadership. Your premier partner for sustainable commercial success across Africa and beyond.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="services.html#consulting">Sales Management</a></li>
+            <li><a href="services.html#training">Training &amp; Coaching</a></li>
+            <li><a href="services.html#recruitment">Recruitment</a></li>
+            <li><a href="services.html#gtm">GTM Strategy</a></li>
+            <li><a href="services.html#executive">Executive Coaching</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get In Touch</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Spintex Road,<br>Accra — Ghana</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:info@tenthconsult.com">info@tenthconsult.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <a href="tel:+233249530350">+233 24 953 0350</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Tenth Consult. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/233249530350" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

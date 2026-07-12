@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tenth Consult | Empowering Growth, Inspiring Leadership</title>
+  <meta name="description" content="Tenth Consult is a premier sales consulting firm in Accra, Ghana — empowering businesses and leaders to achieve sustainable growth, expand markets, and build high-performance teams.">
+  <meta property="og:title" content="Tenth Consult | Empowering Growth, Inspiring Leadership">
+  <meta property="og:description" content="Premier sales consulting firm delivering transformative growth strategies across Africa and beyond.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── LOADER ──────────────────────────── -->
+  <div id="loader">
+    <div class="loader-ring"></div>
+    <p class="loader-text">TENTH CONSULT</p>
+  </div>
+
+  <!-- ── CURSOR GLOW ─────────────────────── -->
+  <div class="cursor-glow"></div>
+
+  <!-- ── PARTICLE CANVAS ─────────────────── -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- ── HEADER ──────────────────────────── -->
+  <header id="main-header">
+    <div class="header-inner">
+      <!-- Logo -->
+      <a href="index.html" class="logo">
+        <img src="IMG-20260710-WA0013.jpg" alt="Tenth Consult"  onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="logo-text" style="display:none">Tenth<span>Consult</span></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html" class="nav-cta"><i class="fas fa-paper-plane"></i> Contact Us</a>
+      </nav>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ── MOBILE NAV ─────────────────────── -->
+  <nav id="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="team.html">Team</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1920&q=80" alt="">
+    </div>
+    <div class="hero-grid"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="hero-content">
+      <!-- Left: Text -->
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Premier Sales Consulting Firm &mdash; Accra, Ghana
+        </div>
+
+        <h1 class="hero-title">
+          <div class="line">
+            <span class="word">Empowering</span>&nbsp;
+            <span class="word accent">Growth,</span>
+          </div>
+          <div class="line">
+            <span class="word">Inspiring</span>&nbsp;
+            <span class="word accent">Leadership</span>
+          </div>
+        </h1>
+
+        <p class="hero-desc">
+          We specialize in sales management consulting, enablement, channel development, and executive coaching — helping you expand into new markets with confidence.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="services.html" class="btn-primary" id="hero-explore-btn">
+            Explore Services <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="contact.html" class="btn-outline" id="hero-contact-btn">
+            <i class="far fa-calendar-check"></i> Book a Consultation
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number"><span data-count="50">0</span>+</div>
+            <div class="stat-label">Clients Served</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number"><span data-count="10">0</span>+</div>
+            <div class="stat-label">Years Expertise</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number"><span data-count="95">0</span>%</div>
+            <div class="stat-label">Client Retention</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number"><span data-count="5">0</span></div>
+            <div class="stat-label">Core Services</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Visual -->
+      <div class="hero-visual">
+        <div class="hero-glow-ring"></div>
+        <div class="hero-glow-ring"></div>
+        <div class="hero-glow-ring"></div>
+        <div class="hero-image-wrap">
+          <img src="tenth.png" alt="Tenth Consult Hero Image" onerror="this.src='https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=700&q=80'">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll Cue -->
+    <div class="scroll-indicator">Scroll</div>
+  </section>
+
+  <!-- ── MARQUEE STRIP ────────────────────── -->
+  <div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item"><span class="dot"></span> Sales Management Consulting</div>
+      <div class="marquee-item"><span class="dot"></span> Training &amp; Coaching</div>
+      <div class="marquee-item"><span class="dot"></span> Recruitment &amp; Placement</div>
+      <div class="marquee-item"><span class="dot"></span> GTM Strategy</div>
+      <div class="marquee-item"><span class="dot"></span> Executive Coaching</div>
+      <div class="marquee-item"><span class="dot"></span> Channel Development</div>
+      <div class="marquee-item"><span class="dot"></span> Sales Enablement</div>
+      <div class="marquee-item"><span class="dot"></span> Market Expansion</div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════════ -->
+  <section class="about-section section">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Image -->
+        <div class="about-image-wrap reveal from-left">
+          <div class="about-image-bg"></div>
+          <img class="about-image-main" src="teaching.png" alt="Consulting Meeting">
+          <img class="about-image-accent" src="maxwel.png" alt="Maxwell Esuman" onerror="this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80'">
+        </div>
+
+        <!-- Content -->
+        <div class="about-content reveal from-right" data-delay="150">
+          <div class="section-tag">About Tenth Consult</div>
+          <h2 class="section-title">Your Partner in<br><span class="accent">Sustainable Commercial</span><br>Success</h2>
+          <p class="about-text">In an era where sales excellence is the definitive competitive advantage, Tenth Consult partners with organizations across industries to optimize sales operations, build high-performance teams, and craft winning go-to-market strategies.</p>
+          <p class="about-text" style="margin-top:.75rem">Our approach is grounded in global best practices, informed by leading sales certification frameworks, and tailored to the unique dynamics of African and international markets.</p>
+
+          <ul class="check-list">
+            <li class="check-item">
+              <span class="check-icon"><i class="fas fa-check"></i></span>
+              Local Expertise with a Global Perspective
+            </li>
+            <li class="check-item">
+              <span class="check-icon"><i class="fas fa-check"></i></span>
+              Results-Driven, Data-Backed Approach
+            </li>
+            <li class="check-item">
+              <span class="check-icon"><i class="fas fa-check"></i></span>
+              End-to-End Sales Value Chain Coverage
+            </li>
+            <li class="check-item">
+              <span class="check-icon"><i class="fas fa-check"></i></span>
+              Certified Methodologies &amp; Frameworks
+            </li>
+          </ul>
+
+          <a href="about.html" class="about-link" id="about-learn-more">
+            Discover Our Story <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SERVICES
+  ═══════════════════════════════════════ -->
+  <section class="services-section section">
+    <div class="container">
+      <div style="text-align:center" class="reveal from-bottom">
+        <div class="section-tag" style="justify-content:center">Our Expertise</div>
+        <h2 class="section-title">Comprehensive <span class="accent">Sales Solutions</span></h2>
+        <p class="section-subtitle" style="margin:1rem auto 0">From strategy to talent to execution — we cover the entire sales value chain to drive predictable, sustainable revenue growth.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <div class="service-card reveal from-bottom" data-delay="0" id="svc-consulting">
+          <span class="svc-number">01</span>
+          <div class="svc-icon"><i class="fas fa-chart-line"></i></div>
+          <h3 class="svc-title">Sales Management Consulting</h3>
+          <p class="svc-desc">Strategic guidance to optimize your sales operations, streamline processes, and drive predictable, sustainable revenue growth.</p>
+          <a href="services.html#consulting" class="svc-link">Explore Service <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card reveal from-bottom" data-delay="100" id="svc-training">
+          <span class="svc-number">02</span>
+          <div class="svc-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <h3 class="svc-title">Training &amp; Coaching</h3>
+          <p class="svc-desc">Equipping your sales teams with the skills, methodologies, and mindsets to excel in competitive, dynamic environments.</p>
+          <a href="services.html#training" class="svc-link">Explore Service <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card reveal from-bottom" data-delay="200" id="svc-recruitment">
+          <span class="svc-number">03</span>
+          <div class="svc-icon"><i class="fas fa-users"></i></div>
+          <h3 class="svc-title">Recruitment &amp; Placement</h3>
+          <p class="svc-desc">Connecting businesses with top-tier sales talent — rigorously screened for track record, acumen, and cultural fit.</p>
+          <a href="services.html#recruitment" class="svc-link">Explore Service <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="service-card reveal from-bottom" data-delay="0" id="svc-gtm">
+          <span class="svc-number">04</span>
+          <div class="svc-icon"><i class="fas fa-rocket"></i></div>
+          <h3 class="svc-title">Go-To-Market Strategy</h3>
+          <p class="svc-desc">Design and execute winning GTM strategies for new products, services, or geographies — from analysis to launch.</p>
+          <a href="services.html#gtm" class="svc-link">Explore Service <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="service-card reveal from-bottom" data-delay="100" id="svc-executive">
+          <span class="svc-number">05</span>
+          <div class="svc-icon"><i class="fas fa-user-tie"></i></div>
+          <h3 class="svc-title">Executive Coaching</h3>
+          <p class="svc-desc">Elevate senior sales leaders — sharpening strategic thinking, executive presence, and transformational impact.</p>
+          <a href="services.html#executive" class="svc-link">Explore Service <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Card 6: CTA card -->
+        <div class="service-card reveal from-bottom" data-delay="200" style="background:var(--orange-dim);border-color:var(--border);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:1rem" id="svc-cta-card">
+          <div style="font-size:2.5rem">🚀</div>
+          <h3 class="svc-title">Ready to Scale?</h3>
+          <p class="svc-desc">Let's design a custom solution for your unique business challenges.</p>
+          <a href="contact.html" class="btn-primary" style="font-size:.85rem;padding:.75rem 1.5rem" id="svc-contact-btn">
+            Get Started <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       STATS
+  ═══════════════════════════════════════ -->
+  <section class="stats-section section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card reveal scale-in" data-delay="0">
+          <div class="stat-big"><span data-count="50">0</span><span class="plus">+</span></div>
+          <div class="stat-desc">Clients Served</div>
+        </div>
+        <div class="stat-card reveal scale-in" data-delay="100">
+          <div class="stat-big"><span data-count="10">0</span><span class="plus">+</span></div>
+          <div class="stat-desc">Years of Expertise</div>
+        </div>
+        <div class="stat-card reveal scale-in" data-delay="200">
+          <div class="stat-big"><span data-count="95">0</span>%</div>
+          <div class="stat-desc">Client Retention Rate</div>
+        </div>
+        <div class="stat-card reveal scale-in" data-delay="300">
+          <div class="stat-big"><span data-count="12">0</span></div>
+          <div class="stat-desc">Industries Covered</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       PROCESS
+  ═══════════════════════════════════════ -->
+  <section class="process-section section">
+    <div class="container">
+      <div style="text-align:center" class="reveal from-bottom">
+        <div class="section-tag" style="justify-content:center">How We Work</div>
+        <h2 class="section-title">Our <span class="accent">Proven Process</span></h2>
+        <p class="section-subtitle" style="margin:1rem auto 0">A structured, outcomes-focused methodology that delivers results at every stage.</p>
+      </div>
+
+      <div class="process-steps">
+        <div class="process-step reveal from-bottom" data-delay="0">
+          <div class="step-circle">01</div>
+          <h4 class="step-title">Diagnose &amp; Discover</h4>
+          <p class="step-desc">Deep-dive assessment of your sales operations, team capabilities, and market position.</p>
+        </div>
+        <div class="process-step reveal from-bottom" data-delay="150">
+          <div class="step-circle">02</div>
+          <h4 class="step-title">Strategize &amp; Design</h4>
+          <p class="step-desc">Co-create a bespoke roadmap tailored to your unique challenges and growth ambitions.</p>
+        </div>
+        <div class="process-step reveal from-bottom" data-delay="300">
+          <div class="step-circle">03</div>
+          <h4 class="step-title">Execute &amp; Enable</h4>
+          <p class="step-desc">Hands-on implementation — training, coaching, recruiting, and process optimization.</p>
+        </div>
+        <div class="process-step reveal from-bottom" data-delay="450">
+          <div class="step-circle">04</div>
+          <h4 class="step-title">Measure &amp; Refine</h4>
+          <p class="step-desc">Continuous performance tracking and iterative refinement to sustain and compound growth.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════════════ -->
+  <section class="testimonials-section section">
+    <div class="container">
+      <div class="reveal from-bottom">
+        <div class="section-tag">Client Voices</div>
+        <h2 class="section-title">What Our <span class="accent">Clients Say</span></h2>
+      </div>
+
+      <div class="testimonials-track">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="quote-mark">"</div>
+          <p class="testimonial-text">Tenth Consult transformed our entire sales operation. Within 6 months, our conversion rates improved by 40% and our team had a completely new level of confidence and capability.</p>
+          <div class="testimonial-author">
+            <img class="testimonial-avatar" src="IMG-20260710-WA0016.jpg" alt="Client" onerror="this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=100&q=80'">
+            <div>
+              <div class="testimonial-name">David Mensah</div>
+              <div class="testimonial-role">CEO, TechHub Ghana</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="quote-mark">"</div>
+          <p class="testimonial-text">The GTM strategy Tenth Consult designed for our West Africa expansion was exceptional. They understood our market nuances better than anyone we'd worked with before.</p>
+          <div class="testimonial-author">
+            <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=100&q=80" alt="Client">
+            <div>
+              <div class="testimonial-name">Amara Diallo</div>
+              <div class="testimonial-role">VP Sales, Fintech Corp</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="quote-mark">"</div>
+          <p class="testimonial-text">Their recruitment process is incredibly thorough. Every candidate they placed has been a top performer. It's been the best talent investment we've made as a company.</p>
+          <div class="testimonial-author">
+            <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Client">
+            <div>
+              <div class="testimonial-name">James Osei</div>
+              <div class="testimonial-role">MD, RetailPro Africa</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="quote-mark">"</div>
+          <p class="testimonial-text">The executive coaching program sharpened my strategic lens and gave me practical tools to lead my team through our most ambitious growth phase yet. Highly recommended.</p>
+          <div class="testimonial-author">
+            <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=100&q=80" alt="Client">
+            <div>
+              <div class="testimonial-name">Grace Abena</div>
+              <div class="testimonial-role">Director, Meridian Group</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CTA
+  ═══════════════════════════════════════ -->
+  <section class="cta-section section">
+    <div class="cta-grid-lines"></div>
+    <div class="container">
+      <div class="cta-content reveal scale-in">
+        <div class="section-tag" style="justify-content:center">Ready to Grow?</div>
+        <h2 class="cta-title">Ready to Unlock Your<br><span style="color:var(--orange)">Sales Potential?</span></h2>
+        <p class="cta-subtitle">Let's discuss how Tenth Consult can help you optimize operations, build a high-performance team, and craft a winning strategy for your market.</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+          <a href="contact.html" class="btn-primary" id="cta-main-btn" style="font-size:1rem;padding:1.1rem 2.5rem">
+            Get in Touch Today <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="services.html" class="btn-outline" id="cta-services-btn" style="font-size:1rem;padding:1.1rem 2.5rem">
+            View Our Services
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <img src="IMG-20260710-WA0013.jpg" alt="Tenth Consult"  onerror="this.style.display='none'">
+          <p>Empowering Growth, Inspiring Leadership. Your premier partner for sustainable commercial success across Africa and beyond.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="services.html#consulting">Sales Management</a></li>
+            <li><a href="services.html#training">Training &amp; Coaching</a></li>
+            <li><a href="services.html#recruitment">Recruitment</a></li>
+            <li><a href="services.html#gtm">GTM Strategy</a></li>
+            <li><a href="services.html#executive">Executive Coaching</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h4>Get In Touch</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Spintex Road,<br>Accra — Ghana</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:info@tenthconsult.com">info@tenthconsult.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <a href="tel:+233249530350">+233 24 953 0350</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Tenth Consult. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── WHATSAPP ─────────────────────────── -->
+  <a href="https://wa.me/233249530350" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

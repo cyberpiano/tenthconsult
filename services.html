@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services | Tenth Consult</title>
+  <meta name="description" content="Explore Tenth Consult's comprehensive suite of sales consulting services — sales management, training, recruitment, GTM strategy, and executive coaching.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-ring"></div>
+    <p class="loader-text">TENTH CONSULT</p>
+  </div>
+
+  <div class="cursor-glow"></div>
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- ── HEADER ───────────────────────────── -->
+  <header id="main-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="IMG-20260710-WA0013.jpg" alt="Tenth Consult"  onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="logo-text" style="display:none">Tenth<span>Consult</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html" class="nav-cta"><i class="fas fa-paper-plane"></i> Contact Us</a>
+      </nav>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav id="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="team.html">Team</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       PAGE HERO
+  ═══════════════════════════════════════ -->
+  <section class="page-hero">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="container">
+      <div class="page-hero-content">
+        <div class="section-tag">What We Offer</div>
+        <h1>Our <span style="color:var(--orange)">Services</span></h1>
+        <p style="color:rgba(255,255,255,.6);font-size:1.05rem;max-width:580px;margin-top:.75rem;line-height:1.7">From strategy to talent to execution — a comprehensive suite of services covering the entire sales value chain, designed to drive revenue and expand your market reach.</p>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep"><i class="fas fa-chevron-right" style="font-size:.65rem"></i></span>
+          <span class="current">Services</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── QUICK NAV ─────────────────────────── -->
+  <div style="background:var(--navy-mid);border-bottom:1px solid rgba(255,255,255,.06);padding:1rem 0;position:sticky;top:90px;z-index:100">
+    <div class="container">
+      <div style="display:flex;gap:1.5rem;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none">
+        <a href="#consulting" style="color:rgba(255,255,255,.5);font-size:.82rem;font-weight:600;white-space:nowrap;padding:.4rem .8rem;border-radius:50px;transition:all .3s;text-decoration:none" onmouseover="this.style.color='var(--orange)';this.style.background='rgba(246,123,34,.1)'" onmouseout="this.style.color='rgba(255,255,255,.5)';this.style.background='transparent'"><i class="fas fa-chart-line" style="margin-right:.4rem"></i>Sales Management</a>
+        <a href="#training"   style="color:rgba(255,255,255,.5);font-size:.82rem;font-weight:600;white-space:nowrap;padding:.4rem .8rem;border-radius:50px;transition:all .3s;text-decoration:none" onmouseover="this.style.color='var(--orange)';this.style.background='rgba(246,123,34,.1)'" onmouseout="this.style.color='rgba(255,255,255,.5)';this.style.background='transparent'"><i class="fas fa-chalkboard-teacher" style="margin-right:.4rem"></i>Training</a>
+        <a href="#recruitment" style="color:rgba(255,255,255,.5);font-size:.82rem;font-weight:600;white-space:nowrap;padding:.4rem .8rem;border-radius:50px;transition:all .3s;text-decoration:none" onmouseover="this.style.color='var(--orange)';this.style.background='rgba(246,123,34,.1)'" onmouseout="this.style.color='rgba(255,255,255,.5)';this.style.background='transparent'"><i class="fas fa-users" style="margin-right:.4rem"></i>Recruitment</a>
+        <a href="#gtm"        style="color:rgba(255,255,255,.5);font-size:.82rem;font-weight:600;white-space:nowrap;padding:.4rem .8rem;border-radius:50px;transition:all .3s;text-decoration:none" onmouseover="this.style.color='var(--orange)';this.style.background='rgba(246,123,34,.1)'" onmouseout="this.style.color='rgba(255,255,255,.5)';this.style.background='transparent'"><i class="fas fa-rocket" style="margin-right:.4rem"></i>GTM Strategy</a>
+        <a href="#executive"  style="color:rgba(255,255,255,.5);font-size:.82rem;font-weight:600;white-space:nowrap;padding:.4rem .8rem;border-radius:50px;transition:all .3s;text-decoration:none" onmouseover="this.style.color='var(--orange)';this.style.background='rgba(246,123,34,.1)'" onmouseout="this.style.color='rgba(255,255,255,.5)';this.style.background='transparent'"><i class="fas fa-user-tie" style="margin-right:.4rem"></i>Executive Coaching</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── MARQUEE ──────────────────────────── -->
+  <div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item"><span class="dot"></span> Sales Management Consulting</div>
+      <div class="marquee-item"><span class="dot"></span> Training &amp; Coaching</div>
+      <div class="marquee-item"><span class="dot"></span> Recruitment &amp; Placement</div>
+      <div class="marquee-item"><span class="dot"></span> GTM Strategy</div>
+      <div class="marquee-item"><span class="dot"></span> Executive Coaching</div>
+      <div class="marquee-item"><span class="dot"></span> Sales Enablement</div>
+      <div class="marquee-item"><span class="dot"></span> Channel Development</div>
+      <div class="marquee-item"><span class="dot"></span> Market Expansion</div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       SERVICE 1: SALES MANAGEMENT
+  ═══════════════════════════════════════ -->
+  <section id="consulting" class="services-detail-section section">
+    <div class="container">
+      <div class="service-detail-grid">
+        <div class="service-img-wrap reveal from-left">
+          <img src="teaching.png" alt="Sales Management Consulting">
+        </div>
+        <div class="reveal from-right" data-delay="150">
+          <span class="service-detail-tag">Service 01</span>
+          <h2 class="service-detail-title">Sales Management<br>Consulting</h2>
+          <p class="service-detail-text">We provide strategic guidance to optimize your sales operations, streamline processes, and drive predictable, sustainable revenue growth. Our consultants work alongside your leadership team to diagnose gaps and design tailored roadmaps for transformation.</p>
+          <ul class="feature-list">
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Sales process audit &amp; optimization</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Revenue forecasting &amp; pipeline management</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">KPI design &amp; performance dashboards</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">CRM strategy &amp; implementation support</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Incentive structure &amp; compensation design</span>
+            </li>
+          </ul>
+          <a href="contact.html" class="btn-primary" id="consulting-cta">
+            Get Started <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SERVICE 2: TRAINING & COACHING
+  ═══════════════════════════════════════ -->
+  <section id="training" class="services-detail-section alt section">
+    <div class="container">
+      <div class="service-detail-grid reverse">
+        <div class="service-img-wrap reveal from-right">
+          <img src="training.png" alt="Training and Coaching">
+        </div>
+        <div class="reveal from-left" data-delay="150">
+          <span class="service-detail-tag">Service 02</span>
+          <h2 class="service-detail-title">Training &amp;<br>Coaching</h2>
+          <p class="service-detail-text">We equip sales teams with the relevant skills, methodologies, and winning mindsets to excel in competitive environments. Our programs are customized, interactive, and built around real-world selling scenarios that produce immediate impact.</p>
+          <ul class="feature-list">
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Sales methodology &amp; techniques workshops</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Negotiation &amp; objection handling training</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Sales leadership development programs</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">One-on-one performance coaching sessions</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Sales mindset &amp; resilience development</span>
+            </li>
+          </ul>
+          <a href="contact.html" class="btn-primary" id="training-cta">
+            Get Started <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SERVICE 3: RECRUITMENT
+  ═══════════════════════════════════════ -->
+  <section id="recruitment" class="services-detail-section section">
+    <div class="container">
+      <div class="service-detail-grid">
+        <div class="service-img-wrap reveal from-left">
+          <img src="recruit.png" alt="Recruitment and Placement">
+        </div>
+        <div class="reveal from-right" data-delay="150">
+          <span class="service-detail-tag">Service 03</span>
+          <h2 class="service-detail-title">Recruitment &amp;<br>Placement</h2>
+          <p class="service-detail-text">We connect businesses with top-tier sales talent — professionals with proven track records, strategic acumen, and the cultural fit to accelerate growth. Our rigorous screening process ensures you get the right people in the right roles.</p>
+          <ul class="feature-list">
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Sales executive &amp; manager search</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Talent assessment &amp; competency mapping</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Onboarding &amp; ramp-up support</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Contract &amp; permanent placement options</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Ongoing performance guarantee</span>
+            </li>
+          </ul>
+          <a href="contact.html" class="btn-primary" id="recruitment-cta">
+            Get Started <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SERVICE 4: GTM STRATEGY
+  ═══════════════════════════════════════ -->
+  <section id="gtm" class="services-detail-section alt section">
+    <div class="container">
+      <div class="service-detail-grid reverse">
+        <div class="service-img-wrap reveal from-right">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Go-To-Market Strategy">
+        </div>
+        <div class="reveal from-left" data-delay="150">
+          <span class="service-detail-tag">Service 04</span>
+          <h2 class="service-detail-title">Go-To-Market<br>Strategy</h2>
+          <p class="service-detail-text">We help businesses design and execute winning go-to-market strategies for new products, services, or geographies. From deep market analysis to channel selection and launch planning, we ensure your market entry is impactful, efficient, and scalable.</p>
+          <ul class="feature-list">
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Market entry &amp; competitive analysis</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Channel partner development &amp; management</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Value proposition &amp; messaging frameworks</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Sales enablement toolkit creation</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Territory planning &amp; coverage model design</span>
+            </li>
+          </ul>
+          <a href="contact.html" class="btn-primary" id="gtm-cta">
+            Get Started <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SERVICE 5: EXECUTIVE COACHING
+  ═══════════════════════════════════════ -->
+  <section id="executive" class="services-detail-section section">
+    <div class="container">
+      <div class="service-detail-grid">
+        <div class="service-img-wrap reveal from-left">
+          <img src="teaching.png" alt="Executive Coaching">
+        </div>
+        <div class="reveal from-right" data-delay="150">
+          <span class="service-detail-tag">Service 05</span>
+          <h2 class="service-detail-title">Executive<br>Coaching</h2>
+          <p class="service-detail-text">Our executive coaching programs are designed for senior sales leaders and C-suite executives who want to elevate their leadership impact, sharpen strategic thinking, and drive transformational organizational change that compounds over time.</p>
+          <ul class="feature-list">
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Leadership style assessment &amp; development</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Strategic vision &amp; decision-making coaching</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Executive presence &amp; communication mastery</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Succession planning &amp; talent pipeline</span>
+            </li>
+            <li class="feature-item">
+              <span class="feature-check"><i class="fas fa-check"></i></span>
+              <span class="feature-text">Organizational culture transformation</span>
+            </li>
+          </ul>
+          <a href="contact.html" class="btn-primary" id="executive-cta">
+            Get Started <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CTA
+  ═══════════════════════════════════════ -->
+  <section class="cta-section section">
+    <div class="cta-grid-lines"></div>
+    <div class="container">
+      <div class="cta-content reveal scale-in">
+        <div class="section-tag" style="justify-content:center">Let's Work Together</div>
+        <h2 class="cta-title">Ready to Transform Your<br><span style="color:var(--orange)">Sales Operation?</span></h2>
+        <p class="cta-subtitle">Let's discuss which services are the right fit for your business goals and growth ambitions. Schedule a free consultation today.</p>
+        <a href="contact.html" class="btn-primary" id="services-cta-final" style="font-size:1rem;padding:1.1rem 2.5rem">
+          Schedule a Consultation <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ──────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="IMG-20260710-WA0013.jpg" alt="Tenth Consult"  onerror="this.style.display='none'">
+          <p>Empowering Growth, Inspiring Leadership. Your premier partner for sustainable commercial success across Africa and beyond.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#consulting">Sales Management</a></li>
+            <li><a href="#training">Training &amp; Coaching</a></li>
+            <li><a href="#recruitment">Recruitment</a></li>
+            <li><a href="#gtm">GTM Strategy</a></li>
+            <li><a href="#executive">Executive Coaching</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get In Touch</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Spintex Road,<br>Accra — Ghana</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:info@tenthconsult.com">info@tenthconsult.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <a href="tel:+233249530350">+233 24 953 0350</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Tenth Consult. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/233249530350" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
